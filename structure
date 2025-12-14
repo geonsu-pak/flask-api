@@ -1,0 +1,11 @@
+/my_flask_app
+├── app.py           
+├── config.py        
+├── users/           
+│   ├── __init__.py  
+│   ├── views.py     
+│   └── models.py    # 👈 DB 모델 정의 파일 추가
+├── chat/
+│   ├── __init__.py  
+│   └── views.py     
+└── db.sqlite        # SQLite DB 파일
